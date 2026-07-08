@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Créditos fotográficos · Infrahost</title>
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="styles.css?v=20260708">
+<style>
+  .page-credits { padding-top: calc(var(--nav-h) + 3rem); padding-bottom: 5rem; }
+  .credits-list li { padding-block: 1rem; border-bottom: 1px solid var(--line); font-size: .95rem; color: var(--mute); }
+  .credits-list a { color: var(--accent); }
+  .back-link { display: inline-block; margin-bottom: 1.5rem; color: var(--mute); }
+</style>
+</head>
+<body>
+<main class="page-credits container">
+  <a class="back-link" href="index.html">← Volver a Infrahost</a>
+  <h1 class="section-title">Créditos fotográficos</h1>
+  <p class="section-lede">Imágenes bajo licencias Creative Commons vía <a href="https://openverse.org" target="_blank" rel="noopener" style="color:var(--accent)">Openverse</a>.</p>
+  <ul class="credits-list" data-credits></ul>
+</main>
+<script defer src="lib/credits-render.js"></script>
+</body>
+</html>

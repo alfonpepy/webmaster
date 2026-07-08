@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infrahost — Infraestructura y seguridad TI en Paraguay</title>
+<meta name="description" content="Infrahost: configuración de nube y on-premise, soporte de servidores Linux/Windows/Unix, firewalls Fortinet/Aruba/Cisco, seguridad WAF/SOC e implementación de IA aplicada a infraestructura.">
+
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap">
+
+<link rel="preload" as="image" href="assets/img/hero-datacenter.webp" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=20260708">
+</head>
+<body>
+
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<nav class="nav" data-nav>
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="Infrahost — inicio">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="navGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#3ea6ff"/>
+            <stop offset="0.6" stop-color="#7c5cff"/>
+            <stop offset="1" stop-color="#22d3a5"/>
+          </linearGradient>
+        </defs>
+        <path d="M20 2 L36 11 V29 L20 38 L4 29 V11 Z" fill="none" stroke="url(#navGrad)" stroke-width="2.2" stroke-linejoin="round"/>
+        <circle cx="20" cy="13" r="2.6" fill="url(#navGrad)"/>
+        <circle cx="12" cy="26" r="2.6" fill="url(#navGrad)"/>
+        <circle cx="28" cy="26" r="2.6" fill="url(#navGrad)"/>
+        <path d="M20 15.6 L12 23.4 M20 15.6 L28 23.4 M12 26 H28" stroke="url(#navGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      infrahost <span class="brand-domain">.com.py</span>
+    </a>
+
+    <div class="nav-links" data-nav-links>
+      <a class="nav-link" href="#servicios">Servicios</a>
+      <a class="nav-link" href="#enfoque">Enfoque</a>
+      <a class="nav-link" href="#proceso">Proceso</a>
+      <a class="nav-link" href="#contacto">Contacto</a>
+    </div>
+
+    <div class="nav-actions">
+      <a class="btn btn-primary nav-cta" href="#contacto">Hablar con un ingeniero</a>
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" data-mobile-menu>
+  <div data-mobile-links>
+    <a href="#servicios">Servicios</a>
+    <a href="#enfoque">Enfoque</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+  <a class="btn btn-ghost" href="#contacto">Hablar con un ingeniero</a>
+</div>
+
+<main id="contenido">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-image-frame" aria-hidden="true">
+      <img src="assets/img/hero-datacenter.webp" alt="" fetchpriority="high" loading="eager" decoding="sync">
+    </div>
+    <div class="hero-gradient" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <p class="kicker">Infraestructura &amp; Seguridad TI · Paraguay</p>
+      <h1 class="hero-title">
+        La infraestructura no debería ser <em>un problema.</em>
+      </h1>
+      <p class="hero-sub">
+        Diseñamos, migramos y sostenemos entornos cloud y on-premise —redes, servidores y seguridad— para que tu operación no dependa de la suerte.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contacto">Hablar con un ingeniero</a>
+        <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" data-marquee></div>
+  </div>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto container">
+    <div class="manifesto-grid">
+      <p class="kicker">Cómo trabajamos</p>
+      <p class="manifesto-text reveal">
+        Trabajamos donde la mayoría de los proveedores no llega: <strong>debajo del sistema operativo</strong>, dentro del firewall, en la arquitectura que nadie nota hasta que falla. Infrahost combina soporte de infraestructura, redes y seguridad en un mismo equipo, para que no tengas que coordinar tres proveedores distintos cada vez que algo se rompe.
+      </p>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats container">
+    <div class="stats-grid" data-stats></div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="services container" id="servicios">
+    <p class="kicker">Qué hacemos</p>
+    <h2 class="section-title">Servicios</h2>
+    <p class="section-lede">Seis frentes de trabajo, un mismo equipo. Cada servicio se puede contratar de forma independiente o como parte de una operación gestionada completa.</p>
+    <div class="service-list" data-services></div>
+  </section>
+
+  <!-- ENFOQUE / PROCESO -->
+  <section class="process container" id="enfoque">
+    <p class="kicker" id="proceso">Cómo avanzamos</p>
+    <h2 class="section-title">Proceso</h2>
+    <p class="section-lede">Sin sorpresas de por medio. Cada proyecto pasa por las mismas tres etapas, documentadas de principio a fin.</p>
+    <div class="process-grid" data-process></div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact container" id="contacto">
+    <div class="contact-top">
+      <p class="kicker">Contacto</p>
+      <h2 class="section-title">¿Hablamos de tu infraestructura?</h2>
+      <p class="section-lede">Contanos qué necesitás y te respondemos con un diagnóstico inicial. Sin formularios eternos, sin vueltas.</p>
+      <a class="contact-email-link" href="mailto:fabiocloud24@gmail.com">fabiocloud24@gmail.com</a>
+      <div class="contact-location">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/>
+          <circle cx="12" cy="10" r="2.6"/>
+        </svg>
+        Asunción, Paraguay
+      </div>
+    </div>
+
+    <div class="contact-form-wrap glass-card">
+      <form data-contact-form action="https://formsubmit.co/fabiocloud24@gmail.com" method="POST" novalidate>
+        <input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="Nueva solicitud desde infrahost.com.py">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="f-name">Nombre</label>
+            <input id="f-name" name="Nombre" type="text" required autocomplete="name">
+          </div>
+          <div class="form-field">
+            <label for="f-company">Empresa</label>
+            <input id="f-company" name="Empresa" type="text" autocomplete="organization">
+          </div>
+          <div class="form-field">
+            <label for="f-email">Correo</label>
+            <input id="f-email" name="Correo" type="email" required autocomplete="email">
+          </div>
+          <div class="form-field">
+            <label for="f-phone">Teléfono (opcional)</label>
+            <input id="f-phone" name="Teléfono" type="tel" autocomplete="tel">
+          </div>
+          <div class="form-field is-wide">
+            <label for="f-service">Servicio de interés</label>
+            <select id="f-service" name="Servicio">
+              <option>Cloud &amp; On-Premise</option>
+              <option>Soporte de servidores</option>
+              <option>Redes &amp; Firewall</option>
+              <option>Servicios críticos</option>
+              <option>Seguridad (WAF / SOC)</option>
+              <option>Inteligencia Artificial</option>
+              <option>Otro / no estoy seguro</option>
+            </select>
+          </div>
+          <div class="form-field is-wide">
+            <label for="f-message">Mensaje</label>
+            <textarea id="f-message" name="Mensaje" required></textarea>
+          </div>
+        </div>
+
+        <div class="contact-form-foot">
+          <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+          <p class="form-note">Respondemos en un plazo de 1 a 2 días hábiles.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer container">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 2 L36 11 V29 L20 38 L4 29 V11 Z" fill="none" stroke="url(#navGrad)" stroke-width="2.2" stroke-linejoin="round"/>
+        <circle cx="20" cy="13" r="2.6" fill="url(#navGrad)"/>
+        <circle cx="12" cy="26" r="2.6" fill="url(#navGrad)"/>
+        <circle cx="28" cy="26" r="2.6" fill="url(#navGrad)"/>
+        <path d="M20 15.6 L12 23.4 M20 15.6 L28 23.4 M12 26 H28" stroke="url(#navGrad)" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span>infrahost.com.py · <span data-year>2026</span></span>
+    </div>
+    <div class="footer-meta">
+      <a href="mailto:fabiocloud24@gmail.com">fabiocloud24@gmail.com</a>
+      <a href="creditos.html">Créditos fotográficos →</a>
+    </div>
+  </div>
+</footer>
+
+<script defer src="lib/manifest.js"></script>
+<script defer src="main.js?v=20260708"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "hero-datacenter": {
+    "src": "assets/img/hero-datacenter.webp",
+    "title": "Free computer server room image",
+    "creator": "Unknown",
+    "creator_url": null,
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.rawpixel.com/image/5912401/image-public-domain-black-technology",
+    "source": "rawpixel"
+  },
+  "network-cables": {
+    "src": "assets/img/network-cables.webp",
+    "title": "Untitled",
+    "creator": "Unknown",
+    "creator_url": null,
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.rawpixel.com/image/5941552/free-public-domain-cc0-photo",
+    "source": "rawpixel"
+  },
+  "cloud-servers": {
+    "src": "assets/img/cloud-servers.webp",
+    "title": "Cables - The Missing Link - Desktop Audio Upgrade Part 2",
+    "creator": "Jordanhill School D&T Dept",
+    "creator_url": "https://www.flickr.com/photos/42042252@N02",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/42042252@N02/5168943814",
+    "source": "flickr"
+  }
+}
