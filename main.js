@@ -245,11 +245,6 @@
     var form = $("[data-contact-form]");
     if (!form) return;
     form.addEventListener("submit", function (e) {
-      var honey = $('input[name="_honey"]', form);
-      if (honey && honey.value) {
-        e.preventDefault();
-        return;
-      }
       if (!form.checkValidity()) {
         e.preventDefault();
         form.reportValidity();
